@@ -50,21 +50,21 @@ Capstone-project-/
 ├── Phishing_URL_Detection_Submission.ipynb
 ├── PhishGuard Presentation.pptx
 ├── requirements.txt
-├── app.py                                     # to be uploaded
-├── features.py                                # to be uploaded
-├── phishguard_phishing_background.jpg          # to be uploaded if used by app
+├── app.py
+├── features.py
+├── phishguard_phishing_background.jpg
 ├── data/
-│   ├── final_balanced_urls.csv                # to be uploaded
-│   └── legitimate_subdomain_candidates.csv    # to be uploaded
+│   ├── final_balanced_urls.csv
+│   └── legitimate_subdomain_candidates.csv
 └── models/
     └── phishing_model_submission.pkl          # to be uploaded
 ```
 
-The notebook and presentation are included. Add the original application files, data snapshots, and saved model(s) from the working project before running or deploying.
+The notebook, presentation, application source code, background image and data snapshots are included. The remaining required runtime file is `models/phishing_model_submission.pkl`, which is loaded by `app.py`.
 
 ## Run locally
 
-After uploading the missing project files, create a Python environment and install dependencies:
+After uploading the saved model, create a Python environment and install dependencies:
 
 ```bash
 python -m pip install -r requirements.txt
