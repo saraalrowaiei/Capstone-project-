@@ -57,14 +57,14 @@ Capstone-project-/
 │   ├── final_balanced_urls.csv
 │   └── legitimate_subdomain_candidates.csv
 └── models/
-    └── phishing_model_submission.pkl          # to be uploaded
+    └── phishing_model_submission.pkl
 ```
 
-The notebook, presentation, application source code, background image and data snapshots are included. The remaining required runtime file is `models/phishing_model_submission.pkl`, which is loaded by `app.py`.
+The notebook, presentation, application source code, background image, data snapshots and compressed trained submission model are included. `app.py` loads `models/phishing_model_submission.pkl` directly.
 
 ## Run locally
 
-After uploading the saved model, create a Python environment and install dependencies:
+Create a Python environment and install dependencies:
 
 ```bash
 python -m pip install -r requirements.txt
