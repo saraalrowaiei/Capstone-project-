@@ -1,8 +1,8 @@
 # Data files
 
-Upload the original collected data snapshots from the final PhishGuard project to this folder:
+This folder contains the original collected data snapshots used in the final PhishGuard technical report:
 
-- `final_balanced_urls.csv`
-- `legitimate_subdomain_candidates.csv`
+- `final_balanced_urls.csv` — original combined URL dataset.
+- `legitimate_subdomain_candidates.csv` — additional legitimate URLs for subdomain coverage.
 
-These exact files are required to reproduce the notebook. They have not been uploaded yet. Treat URLs in these datasets as untrusted; do not visit them.
+Both files are required to reproduce the notebook. Treat URLs in these datasets as untrusted; do not visit them.
