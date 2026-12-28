@@ -1,0 +1,15 @@
+# Dependency list based on the final notebook and Streamlit workflow.
+# Confirm the exact versions and any extra imports against the original working environment.
+streamlit
+pandas
+numpy
+scikit-learn
+joblib
+tldextract
+matplotlib
+seaborn
+shap
+jupyter
+requests
+beautifulsoup4
+lxml
