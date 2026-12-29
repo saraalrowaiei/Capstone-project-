@@ -16,9 +16,10 @@ URLs with a phishing score of 40% or higher are flagged as potentially phishing.
 
 ## Application preview
 
-![PhishGuard scanner showing a likely legitimate prediction](screenshots/likely-legitimate.webp)
+![PhishGuard application home screen](screenshots/application-preview.webp)
 
-[View potential phishing detection example](screenshots/potential-phishing.webp) — this example uses a documentation-only IP address, not a verified live phishing website.
+- [Likely legitimate prediction example](screenshots/likely-legitimate.webp)
+- [Potential phishing detection example](screenshots/potential-phishing.webp) — uses a documentation-only IP address, not a verified live phishing website.
 
 ## Methodology
 
