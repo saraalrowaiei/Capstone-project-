@@ -1,11 +1,11 @@
-# Dependency list based on the final notebook and Streamlit workflow.
-# Confirm the exact versions and any extra imports against the original working environment.
+# PhishGuard: model and feature-extraction dependencies pinned to the working submission environment.
+# Other packages support the application and reproducible notebook.
 streamlit
-pandas
-numpy
-scikit-learn
-joblib
-tldextract
+pandas==3.0.5
+numpy==2.5.2
+scikit-learn==1.9.1
+joblib==1.6.0
+tldextract==5.4.0
 matplotlib
 seaborn
 shap
