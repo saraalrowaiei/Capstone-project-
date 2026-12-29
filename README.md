@@ -67,19 +67,37 @@ The 95% Recall target was not achieved on the main test set. Full methodology, m
 - **Matplotlib, Seaborn and SHAP:** visualization and explainability.
 - **Streamlit:** public application deployment.
 
-## Project files
+## Repository structure
 
-| File / folder | Description |
+```text
+Capstone-project-/
+├── Presentation/
+│   └── PhishGuard Presentation.pptx
+├── data/
+│   ├── README.md
+│   ├── final_balanced_urls.csv
+│   └── legitimate_subdomain_candidates.csv
+├── models/
+│   ├── README.md
+│   └── phishing_model_submission.pkl
+├── screenshots/
+│   ├── application-preview.webp
+│   ├── likely-legitimate.webp
+│   └── potential-phishing.webp
+├── Phishing_URL_Detection_Submission.ipynb
+├── app.py
+├── features.py
+├── phishguard_phishing_background.jpg
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
+
+| Deliverable | Description |
 | --- | --- |
-| [Final notebook](Phishing_URL_Detection_Submission.ipynb) | Data preparation, analysis, model training and evaluation |
-| [Presentation/](Presentation/) | [Final presentation deck](Presentation/PhishGuard%20Presentation.pptx) |
-| [app.py](app.py) | Streamlit application |
-| [features.py](features.py) | URL feature extraction |
-| [data/](data/) | Saved dataset snapshots |
-| [models/](models/) | Trained submission model |
-| [screenshots/](screenshots/) | Application screenshots |
-| [requirements.txt](requirements.txt) | Python dependencies |
-| [Background image](phishguard_phishing_background.jpg) | Application visual asset |
+| [Final Jupyter notebook](Phishing_URL_Detection_Submission.ipynb) | Complete data analysis, model development and evaluation |
+| [Final presentation](Presentation/PhishGuard%20Presentation.pptx) | Project overview, methodology, findings and demonstration |
+| [PhishGuard application](https://phishguard-sara.streamlit.app/) | Interactive phishing URL detection tool |
 
 ## Run locally
 
