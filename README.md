@@ -21,15 +21,34 @@ URLs with a phishing score of 40% or higher are flagged as potentially phishing.
 - [Likely legitimate prediction example](screenshots/likely-legitimate.webp)
 - [Potential phishing detection example](screenshots/potential-phishing.webp) — uses a documentation-only IP address, not a verified live phishing website.
 
-## Methodology
+## Dataset overview
 
-- Collected URLs from PhishTank, OpenPhish, Tranco and public website sitemaps, including genuine subdomains.
-- Extracted URL-based features and grouped data by registered domain to reduce data leakage.
-- Compared Logistic Regression, Random Forest and Linear SVM using grouped cross-validation and hyperparameter tuning.
+The dataset was collected from OpenPhish and PhishTank (phishing URLs), Tranco and public website sitemaps (legitimate URLs). Genuine non-www subdomains were included to improve data diversity.
+
+- **Original cleaned dataset:** 83,908 URLs (50.08% legitimate and 49.92% phishing).
+- **Final dataset:** 98,671 unique URLs, including the reserved legitimate-subdomain challenge set.
+
+| Dataset split | URLs |
+| --- | ---: |
+| Training | 76,921 |
+| Main test | 16,782 |
+| Additional legitimate challenge | 4,968 |
+| **Total** | **98,671** |
+
+The training data contained 56.44% legitimate and 43.56% phishing URLs. Saved data snapshots are available in [data/](data/). Treat URLs in the datasets as untrusted; do not open them.
+
+## Project workflow and methodology
+
+1. Collect, clean and normalize URLs, removing duplicates and conflicting labels.
+2. Explore the data and extract 18 numerical and binary candidate URL features.
+3. Split the data by registered domain to reduce leakage and evaluate unfamiliar domains.
+4. Compare Logistic Regression, Random Forest and Linear SVM using five-fold grouped cross-validation and GridSearchCV with Recall as the scoring metric.
+5. Select the best model and tune its decision threshold on validation predictions.
+6. Evaluate on held-out data, interpret the results using feature importance and SHAP, and deploy the trained model using Streamlit.
 
 ## Final model
 
-Random Forest was selected based on its highest cross-validation Recall.
+Random Forest was selected based on its highest cross-validation Recall. The final pipeline uses 14 features selected with SelectKBest (ANOVA F-test) and a tuned decision threshold of 0.40.
 
 | Metric | Result |
 | --- | ---: |
@@ -39,6 +58,14 @@ Random Forest was selected based on its highest cross-validation Recall.
 | Test Precision | 85.09% |
 
 The 95% Recall target was not achieved on the main test set. Full methodology, model comparisons and error analysis are available in the final notebook and presentation.
+
+## Technologies used
+
+- **Python and Jupyter Notebook:** development and analysis.
+- **Pandas and NumPy:** data processing.
+- **Scikit-learn and Joblib:** model training, evaluation and serialization.
+- **Matplotlib, Seaborn and SHAP:** visualization and explainability.
+- **Streamlit:** public application deployment.
 
 ## Project files
 
@@ -67,4 +94,4 @@ To reproduce the analysis, open the final notebook in Jupyter and run its cells 
 
 ## Limitations
 
-PhishGuard analyzes URL characteristics rather than website content or reputation. Unfamiliar domains and legitimate subdomains may be misclassified. The application supports, but does not replace, manual security verification.
+PhishGuard analyzes URL characteristics rather than website content or reputation. Unfamiliar domains and legitimate subdomains may be misclassified. The additional legitimate-subdomain challenge produced a 45.21% false-positive rate, highlighting an opportunity to improve generalization. The application supports, but does not replace, manual security verification.
