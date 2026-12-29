@@ -23,6 +23,18 @@ Detect phishing URLs while minimizing false negatives. Recall is the main evalua
 
 The prediction is advisory and does not guarantee that a website is safe.
 
+## Application screenshots
+
+**Example 1 — Likely legitimate (3.94% phishing score)**
+
+![PhishGuard scanner showing a likely legitimate prediction](screenshots/likely-legitimate.webp)
+
+**Example 2 — Potential phishing detected (91.50% phishing score)**
+
+![PhishGuard scanner showing a potential phishing warning](screenshots/potential-phishing.webp)
+
+The second URL uses a documentation-only IP address as an illustrative test case; it is not a verified live phishing website. Both examples show model predictions, not guarantees of website safety.
+
 ## Project data and methodology
 
 - Data sources: PhishTank, OpenPhish, Tranco and public website sitemaps.
@@ -57,6 +69,9 @@ Capstone-project-/
 ├── app.py
 ├── features.py
 ├── phishguard_phishing_background.jpg
+├── screenshots/
+│   ├── likely-legitimate.webp
+│   └── potential-phishing.webp
 ├── data/
 │   ├── README.md
 │   ├── final_balanced_urls.csv
