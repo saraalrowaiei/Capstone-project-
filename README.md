@@ -10,7 +10,7 @@ Detect phishing URLs while minimizing false negatives. Recall is the main evalua
 
 ## Live application
 
-**Public website:** deployment pending. The verified website link will be added here once PhishGuard is live.
+**Public website:** [Open PhishGuard](https://phishguard-sara.streamlit.app/)
 
 - [Final presentation (PowerPoint)](Presentation/PhishGuard%20Presentation.pptx)
 - [Final notebook](Phishing_URL_Detection_Submission.ipynb)
