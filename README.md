@@ -10,7 +10,10 @@ Detect phishing URLs while minimizing false negatives. Recall is the main evalua
 
 ## Live application
 
-The Streamlit deployment URL is pending. Add the publicly accessible PhishGuard link here once deployment is confirmed.
+**Public website:** deployment pending. The verified website link will be added here once PhishGuard is live.
+
+- [Final presentation (PowerPoint)](Presentation/PhishGuard%20Presentation.pptx)
+- [Final notebook](Phishing_URL_Detection_Submission.ipynb)
 
 ## How to use PhishGuard
 
@@ -48,15 +51,18 @@ The notebook includes confusion-matrix evaluation, feature importance, SHAP and 
 Capstone-project-/
 ├── README.md
 ├── Phishing_URL_Detection_Submission.ipynb
-├── PhishGuard Presentation.pptx
+├── Presentation/
+│   └── PhishGuard Presentation.pptx
 ├── requirements.txt
 ├── app.py
 ├── features.py
 ├── phishguard_phishing_background.jpg
 ├── data/
+│   ├── README.md
 │   ├── final_balanced_urls.csv
 │   └── legitimate_subdomain_candidates.csv
 └── models/
+    ├── README.md
     └── phishing_model_submission.pkl
 ```
 
@@ -72,11 +78,6 @@ streamlit run app.py
 ```
 
 Launch the notebook with Jupyter and run the cells from top to bottom using the saved CSV snapshots (`collect_new_data = False`). The notebook saves a separate submission model and verifies its predictions.
-
-## Deliverables
-
-- [Technical report (Jupyter Notebook)](Phishing_URL_Detection_Submission.ipynb)
-- [Final presentation (PowerPoint)](PhishGuard%20Presentation.pptx)
 
 ## Limitations
 
